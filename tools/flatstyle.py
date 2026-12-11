@@ -10,6 +10,15 @@ def has_art(rgba):
     px = a[..., :3][m].astype(np.int32); q = px // 16; key = q[:, 0] * 256 + q[:, 1] * 16 + q[:, 2]
     vals, cnt = np.unique(key, return_counts=True); base = px[key == vals[cnt.argmax()]].mean(0)
     return float((np.abs(px - base).sum(1) > 150).mean()) >= 0.006
+def loose(im, col=''):
+    """The mock-up as RGBA with a transparent surround. Printful's flat and ghost garment mock-ups already have one;
+    some (hats, for example) come back on a solid backdrop, which is cut away here like a white-background photo.
+    None when it cannot be cut out cleanly, so a square backdrop is never pasted onto a Rebel News background."""
+    rgba = im.convert('RGBA')
+    if (np.asarray(rgba)[..., 3] > 250).mean() < 0.97: return rgba
+    cut, kind = styled.cutout(im.convert('RGB'))
+    if cut is None: print('  ', col, 'mock-up is on a solid backdrop that could not be cut out:', kind, flush=True)
+    return cut
 Q = '''query($id:ID!){product(id:$id){title productType collections(first:40){nodes{handle}} featuredMedia{id}
  media(first:80){nodes{id alt ... on MediaImage{image{url width height}}}}
  variants(first:100){nodes{id selectedOptions{name value} media(first:1){nodes{id}}}}}}'''
@@ -96,8 +105,8 @@ def one(pid, only=None, shared=False, skip_done=False):
     theme = styled.theme_for(cols, p['productType'], p['title'])
     def art(col, url):
         """The colour's mock-up as RGBA, or None when it is blank even after asking again for that colour alone."""
-        rgba = Image.open(io.BytesIO(requests.get(url, timeout=120).content)).convert('RGBA')
-        if has_art(rgba): return rgba
+        rgba = loose(Image.open(io.BytesIO(requests.get(url, timeout=120).content)), col)
+        if rgba is not None and has_art(rgba): return rgba
         if not shared or col not in ctx: return None
         vid, body = ctx[col]
         print(pid, col, 'blank; option groups offered', og, '| used', want, flush=True)
@@ -111,8 +120,8 @@ def one(pid, only=None, shared=False, skip_done=False):
                 if st != 'pending': break
             mk = next((m for m in (s2.get('result') or {}).get('mockups') or [] if m.get('mockup_url')), None)
             if not mk: print(pid, col, 'retry', grp, 'returned no mock-up', st); continue
-            raw = requests.get(mk['mockup_url'], timeout=120).content; r2 = Image.open(io.BytesIO(raw)).convert('RGBA')
-            ok = has_art(r2); print(pid, col, 'retry alone with', grp, '->', 'has the design' if ok else 'still blank', flush=True)
+            raw = requests.get(mk['mockup_url'], timeout=120).content; r2 = loose(Image.open(io.BytesIO(raw)), col)
+            ok = r2 is not None and has_art(r2); print(pid, col, 'retry alone with', grp, '->', 'has the design' if ok else 'still blank', flush=True)
             if ok: return r2
             if k == 0 and len(BLANKS) < 3:
                 import os; os.makedirs('results/mockups', exist_ok=True); BLANKS.append(pid)
