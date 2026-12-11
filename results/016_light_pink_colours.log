@@ -1,0 +1,136 @@
+shopify token ok; scopes: write_products,write_files,write_publications,write_online_store_navigation
+
+== No Balls in Women's Stalls Unisex T-Shirt 7722084925574
+  blank: 71 Unisex Staple T-Shirt | Bella + Canvas 3001
+  art copied from Olive [('front_large', 1056995530, 'no-balls-in-womens-stalls-WHITE.png')] | variant options [{'id': 'embroidery_type', 'value': 'flat'}, {'id': 'thread_colors', 'value': []}, {'id': 'text_thread_colors', 'value': []}, {'id': 'thread_colors_3d', 'value': []}, {'id': 'thread_colors_chest_left', 'value': []}, {'id': 'text_thread_colors_chest_left', 'value': []}, {'id': 'thread_colors_chest_center', 'value': []}, {'id': 'text_thread_colors_chest_center', 'value': []}, {'id': 'thread_colors_large_center', 'value': []}, {'id': 'text_thread_colors_large_center', 'value': []}, {'id': 'thread_colors_sleeve_left_top', 'value': []}, {'id': 'text_thread_colors_sleeve_left_top', 'value': []}, {'id': 'thread_colors_sleeve_right_top', 'value': []}, {'id': 'text_thread_colors_sleeve_right_top', 'value': []}, {'id': 'lifelike', 'value': False}]
+   pinks on this blank: {'Charity Pink': ('#FF6284', ['2XL', 'L', 'M', 'S', 'XL', 'XS']), 'Pink': ('#fdbfc7', ['2XL', '3XL', '4XL', 'L', 'M', 'S', 'XL', 'XS']), 'Soft Pink': ('#ffd8e1', ['2XL', '3XL', '4XL', 'L', 'M', 'S', 'XL'])}
+  pink colour: Pink #fdbfc7
+  created 5 Pink variants at ['39.00', '42.00']
+  link No Balls in Women's Stalls Unisex T-Shirt / Pink / S -> 4136 Bella + Canvas 3001 Unisex Short Sleeve Jersey T-Shirt with Tear Away Label (Pink / S) ok
+  link No Balls in Women's Stalls Unisex T-Shirt / Pink / M -> 4137 Bella + Canvas 3001 Unisex Short Sleeve Jersey T-Shirt with Tear Away Label (Pink / M) ok
+  link No Balls in Women's Stalls Unisex T-Shirt / Pink / L -> 4138 Bella + Canvas 3001 Unisex Short Sleeve Jersey T-Shirt with Tear Away Label (Pink / L) ok
+  link No Balls in Women's Stalls Unisex T-Shirt / Pink / XL -> 4139 Bella + Canvas 3001 Unisex Short Sleeve Jersey T-Shirt with Tear Away Label (Pink / XL) ok
+  link No Balls in Women's Stalls Unisex T-Shirt / Pink / 2XL -> 4140 Bella + Canvas 3001 Unisex Short Sleeve Jersey T-Shirt with Tear Away Label (Pink / 2XL) ok
+7722084925574 Pink print file 1056995530 front_large no-balls-in-womens-stalls-WHITE.png preview-only | all types ['front_large', 'preview']
+7722084925574 LINKS now: {'Pink': []} | lead photo 30410225614982 | photos 3
+7722084925574 PLAN: {'Pink': 'NEW'}
+7722084925574 Pink blank; option groups offered ['Collage', 'Collage Ghost', "Couple's", 'Flat', 'Flat 2', 'Flat Lifestyle', 'Folded', 'Ghost', 'Ghost 2', 'Ghost 3', 'Halloween', 'Holiday season', 'Labels', "Men's", "Men's 2", "Men's 3", "Men's 4", "Men's 5", "Men's Lifestyle", "Men's Lifestyle 2", "Men's Lifestyle 3", "Men's Lifestyle 4", "Men's Lifestyle 5", "Men's Lifestyle 6", 'Multi-product', 'On Hanger', 'Product details', 'Red, white & blue', 'Spring/summer vibes', "Valentine's Day", "Women's 2", "Women's 3", "Women's 4", "Women's 5", "Women's Lifestyle", "Women's Lifestyle 2", "Women's Lifestyle 3", "Women's Lifestyle 4", 'Wrinkled', 'Zoomed in'] | used ['Flat']
+7722084925574 Pink retry alone with ['Flat'] -> still blank
+7722084925574 Pink retry alone with ['Ghost'] -> still blank
+7722084925574 skip colour Pink mock-up came back blank
+  photos swapped or added: 0
+  photo from Printful preview on newsdesk ok
+  alt text set ok
+
+== Assume My Gender (Pink) Unisex T-Shirt 7231854182534
+  blank: 71 Unisex Staple T-Shirt | Bella + Canvas 3001
+  art copied from White [('default', 420068021, 'Assume-My-Gender_pink_trans.png')] | variant options [{'id': 'embroidery_type', 'value': 'flat'}, {'id': 'thread_colors', 'value': []}, {'id': 'text_thread_colors', 'value': []}, {'id': 'thread_colors_3d', 'value': []}, {'id': 'thread_colors_chest_left', 'value': []}, {'id': 'text_thread_colors_chest_left', 'value': []}, {'id': 'thread_colors_chest_center', 'value': []}, {'id': 'text_thread_colors_chest_center', 'value': []}, {'id': 'thread_colors_large_center', 'value': []}, {'id': 'text_thread_colors_large_center', 'value': []}, {'id': 'thread_colors_sleeve_left_top', 'value': []}, {'id': 'text_thread_colors_sleeve_left_top', 'value': []}, {'id': 'thread_colors_sleeve_right_top', 'value': []}, {'id': 'text_thread_colors_sleeve_right_top', 'value': []}, {'id': 'lifelike', 'value': False}]
+   pinks on this blank: {'Charity Pink': ('#FF6284', ['2XL', 'L', 'M', 'S', 'XL', 'XS']), 'Pink': ('#fdbfc7', ['2XL', '3XL', '4XL', 'L', 'M', 'S', 'XL', 'XS']), 'Soft Pink': ('#ffd8e1', ['2XL', '3XL', '4XL', 'L', 'M', 'S', 'XL'])}
+  pink colour: Pink #fdbfc7
+  created 5 Pink variants at ['39.00']
+  link Assume My Gender (Pink) Unisex T-Shirt / Pink / S -> 4136 Bella + Canvas 3001 Unisex Short Sleeve Jersey T-Shirt with Tear Away Label (Pink / S) ok
+  link Assume My Gender (Pink) Unisex T-Shirt / Pink / M -> 4137 Bella + Canvas 3001 Unisex Short Sleeve Jersey T-Shirt with Tear Away Label (Pink / M) ok
+  link Assume My Gender (Pink) Unisex T-Shirt / Pink / L -> 4138 Bella + Canvas 3001 Unisex Short Sleeve Jersey T-Shirt with Tear Away Label (Pink / L) ok
+  link Assume My Gender (Pink) Unisex T-Shirt / Pink / XL -> 4139 Bella + Canvas 3001 Unisex Short Sleeve Jersey T-Shirt with Tear Away Label (Pink / XL) ok
+  link Assume My Gender (Pink) Unisex T-Shirt / Pink / 2XL -> 4140 Bella + Canvas 3001 Unisex Short Sleeve Jersey T-Shirt with Tear Away Label (Pink / 2XL) ok
+7231854182534 Pink print file 420068021 default Assume-My-Gender_pink_trans.png preview-only | all types ['default', 'preview']
+7231854182534 LINKS now: {'Pink': []} | lead photo 26598528942214 | photos 3
+7231854182534 PLAN: {'Pink': 'NEW'}
+7231854182534 Pink -> navy
+7231854182534 variants re-pointed 5 | photos added 1
+  photos swapped or added: 1
+  alt text set ok
+
+== Female Symbol (Pink Logo) Baseball Cap 6722074509446
+  blank: 206 Classic Dad Hat | Yupoong 6245CM
+  art copied from White [('default', 420068027, 'Female-Symbol_pink_trans.png')] | variant options [{'id': 'embroidery_type', 'value': 'flat'}, {'id': 'thread_colors', 'value': ['#cc3366']}, {'id': 'text_thread_colors', 'value': []}, {'id': 'thread_colors_3d', 'value': ['#cc3366']}, {'id': 'thread_colors_back', 'value': []}, {'id': 'text_thread_colors_back', 'value': []}, {'id': 'thread_colors_right', 'value': []}, {'id': 'text_thread_colors_right', 'value': []}, {'id': 'thread_colors_left', 'value': []}, {'id': 'text_thread_colors_left', 'value': []}]
+   pinks on this blank: {'Pink': ('#fab2ba', ['One size'])}
+  pink colour: Pink #fab2ba
+  created 1 Pink variants at ['39.00']
+  link Female Symbol (Pink Logo) Baseball Cap / Pink -> 7858 Yupoong Unstructured Classic Dad Cap - 6245CM (Pink) ok
+6722074509446 Pink print file 420068027 default Female-Symbol_pink_trans.png preview-only | all types ['default', 'preview']
+  photo ERROR KeyError 'front'
+  photo from Printful preview on neon ok
+  alt text set ok
+
+== No Balls in Women's Stalls Unisex Long Sleeve Shirt 15504386490502
+  blank: 356 Unisex Long Sleeve Tee | Bella + Canvas 3501
+  art copied from Dark Grey Heather [('front_large', 1056995530, 'no-balls-in-womens-stalls-WHITE.png')] | variant options [{'id': 'embroidery_type', 'value': 'flat'}, {'id': 'thread_colors', 'value': []}, {'id': 'text_thread_colors', 'value': []}, {'id': 'thread_colors_3d', 'value': []}, {'id': 'thread_colors_chest_left', 'value': []}, {'id': 'text_thread_colors_chest_left', 'value': []}, {'id': 'thread_colors_chest_center', 'value': []}, {'id': 'text_thread_colors_chest_center', 'value': []}, {'id': 'thread_colors_large_center', 'value': []}, {'id': 'text_thread_colors_large_center', 'value': []}, {'id': 'thread_colors_wrist_left', 'value': []}, {'id': 'text_thread_colors_wrist_left', 'value': []}, {'id': 'thread_colors_wrist_right', 'value': []}, {'id': 'text_thread_colors_wrist_right', 'value': []}, {'id': 'lifelike', 'value': False}, {'id': 'license_type', 'value': []}]
+   candidate 1580 Unisex Garment Dye Heavyweight Long Sleeve Tee | Bella + Canvas 4851GD | pinks [] | usable: None None
+   candidate 374 Men’s Champion Long Sleeve T-Shirt | CC8C | pinks [] | usable: None None
+   candidate 956 Men's Heavyweight Long Sleeve T-Shirt | Cotton Heritage MC1186 | pinks [] | usable: None None
+   candidate 57 Unisex Long Sleeve Shirt | Gildan 2400 | pinks ['Light Pink'] | usable: Light Pink #f7b4ce
+   candidate 1670 Long Sleeve Crewneck Tee | Lane Seven LS15009 | pinks ['Pale Pink'] | usable: None None
+   candidate 116 Men's Fitted Long Sleeve Shirt | Next Level 3601 | pinks [] | usable: None None
+   candidate 610 Unisex Long Sleeve T-Shirt | Printstar 00102-CVL | pinks ['Light Pink'] | usable: Light Pink #ffe6e0
+   candidate 753 Unisex Garment-Dyed Heavyweight Long Sleeve Shirt | Comfort Colors 6014 | pinks [] | usable: None None
+   candidate 748 Unisex Premium Heavyweight Long Sleeve Shirt | AS Colour 5081 | pinks [] | usable: None None
+  CHOSEN long-sleeve blank: 57 Unisex Long Sleeve Shirt | Gildan 2400 Light Pink #f7b4ce
+   pinks on this blank: {'Light Pink': ('#f7b4ce', ['2XL', 'L', 'M', 'S', 'XL'])}
+  pink colour: Light Pink #f7b4ce
+  created 5 Light Pink variants at ['45.00', '48.00']
+  link No Balls in Women's Stalls Unisex Long Sleeve Shirt / Light Pink / S -> 3512 Gildan 2400 Ultra Cotton Long Sleeve T-Shirt (Light Pink / S) ok
+  link No Balls in Women's Stalls Unisex Long Sleeve Shirt / Light Pink / M -> 3513 Gildan 2400 Ultra Cotton Long Sleeve T-Shirt (Light Pink / M) ok
+  link No Balls in Women's Stalls Unisex Long Sleeve Shirt / Light Pink / L -> 3514 Gildan 2400 Ultra Cotton Long Sleeve T-Shirt (Light Pink / L) ok
+  link No Balls in Women's Stalls Unisex Long Sleeve Shirt / Light Pink / XL -> 3515 Gildan 2400 Ultra Cotton Long Sleeve T-Shirt (Light Pink / XL) ok
+  link No Balls in Women's Stalls Unisex Long Sleeve Shirt / Light Pink / 2XL -> 3516 Gildan 2400 Ultra Cotton Long Sleeve T-Shirt (Light Pink / 2XL) ok
+  description colour line updated 
+15504386490502 Light Pink print file 1056995530 front_large no-balls-in-womens-stalls-WHITE.png preview-only | all types ['front_large', 'preview']
+15504386490502 LINKS now: {'Light Pink': []} | lead photo 46895279702150 | photos 2
+15504386490502 PLAN: {'Light Pink': 'NEW'}
+15504386490502 Light Pink blank; option groups offered ['Flat', 'Flat 2', 'Labels', "Men's", "Men's 2", "Men's 3", 'Template', "Women's"] | used ['Flat']
+15504386490502 Light Pink retry alone with ['Flat'] -> still blank
+15504386490502 skip colour Light Pink mock-up came back blank
+  photos swapped or added: 0
+  photo from Printful preview on redpaper ok
+  alt text set ok
+
+== REBEL Logo Unisex Hoodie: Light Pink photo
+6890460250246 already styled: 1 colours | to do: []
+  photos swapped or added: 0
+  alt text set ok
+7722084925574 audit ERROR RuntimeError [{'message': 'Access denied for inventoryLevels field. Required access: `read_inventory` access scope.', 'locations': [{'line': 2, 'column': 98}], 'extensions': {'code': 'ACCESS_DENIED', 'documentatio
+7231854182534 audit ERROR RuntimeError [{'message': 'Access denied for inventoryLevels field. Required access: `read_inventory` access scope.', 'locations': [{'line': 2, 'column': 98}], 'extensions': {'code': 'ACCESS_DENIED', 'documentatio
+6722074509446 audit ERROR RuntimeError [{'message': 'Access denied for inventoryLevels field. Required access: `read_inventory` access scope.', 'locations': [{'line': 2, 'column': 98}], 'extensions': {'code': 'ACCESS_DENIED', 'documentatio
+15504386490502 audit ERROR RuntimeError [{'message': 'Access denied for inventoryLevels field. Required access: `read_inventory` access scope.', 'locations': [{'line': 2, 'column': 98}], 'extensions': {'code': 'ACCESS_DENIED', 'documentatio
+6890460250246 audit ERROR RuntimeError [{'message': 'Access denied for inventoryLevels field. Required access: `read_inventory` access scope.', 'locations': [{'line': 2, 'column': 98}], 'extensions': {'code': 'ACCESS_DENIED', 'documentatio
+
+REPORT {
+ "7722084925574": {
+  "title": "No Balls in Women's Stalls Unisex T-Shirt",
+  "art_from": "Olive",
+  "colour": "Pink",
+  "colour_code": "#fdbfc7",
+  "linked": "5/5",
+  "status": "done"
+ },
+ "7231854182534": {
+  "title": "Assume My Gender (Pink) Unisex T-Shirt",
+  "art_from": "White",
+  "colour": "Pink",
+  "colour_code": "#fdbfc7",
+  "linked": "5/5",
+  "status": "done"
+ },
+ "6722074509446": {
+  "title": "Female Symbol (Pink Logo) Baseball Cap",
+  "art_from": "White",
+  "colour": "Pink",
+  "colour_code": "#fab2ba",
+  "linked": "1/1",
+  "status": "done"
+ },
+ "15504386490502": {
+  "title": "No Balls in Women's Stalls Unisex Long Sleeve Shirt",
+  "art_from": "Dark Grey Heather",
+  "blank": "Unisex Long Sleeve Shirt | Gildan 2400",
+  "colour": "Light Pink",
+  "colour_code": "#f7b4ce",
+  "linked": "5/5",
+  "status": "done"
+ },
+ "6890460250246": {
+  "title": "REBEL Logo Unisex Hoodie",
+  "status": "done"
+ }
+}

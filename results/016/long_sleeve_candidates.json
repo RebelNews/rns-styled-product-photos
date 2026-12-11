@@ -1,0 +1,127 @@
+[
+ {
+  "id": 1580,
+  "title": "Unisex Garment Dye Heavyweight Long Sleeve Tee | Bella + Canvas 4851GD",
+  "brand": "Bella + Canvas",
+  "model": "4851GD",
+  "pick": null,
+  "code": null,
+  "techniques": [
+   "DTFILM"
+  ],
+  "pinks": []
+ },
+ {
+  "id": 374,
+  "title": "Men\u2019s Champion Long Sleeve T-Shirt | CC8C",
+  "brand": "Champion",
+  "model": "CC8C",
+  "pick": null,
+  "code": null,
+  "techniques": [
+   "DTG",
+   "EMBROIDERY"
+  ],
+  "pinks": []
+ },
+ {
+  "id": 956,
+  "title": "Men's Heavyweight Long Sleeve T-Shirt | Cotton Heritage MC1186",
+  "brand": "Cotton Heritage",
+  "model": "MC1186",
+  "pick": null,
+  "code": null,
+  "techniques": [
+   "EMBROIDERY",
+   "DTG",
+   "DTFILM"
+  ],
+  "pinks": []
+ },
+ {
+  "id": 57,
+  "title": "Unisex Long Sleeve Shirt | Gildan 2400",
+  "brand": "Gildan",
+  "model": "2400",
+  "pick": "Light Pink",
+  "code": "#f7b4ce",
+  "techniques": [
+   "DTG",
+   "EMBROIDERY",
+   "DTFILM"
+  ],
+  "pinks": [
+   "Light Pink"
+  ]
+ },
+ {
+  "id": 1670,
+  "title": "Long Sleeve Crewneck Tee | Lane Seven LS15009",
+  "brand": "Lane Seven",
+  "model": "LS15009",
+  "pick": null,
+  "code": null,
+  "techniques": [
+   "DTG"
+  ],
+  "pinks": [
+   "Pale Pink"
+  ]
+ },
+ {
+  "id": 116,
+  "title": "Men's Fitted Long Sleeve Shirt | Next Level 3601",
+  "brand": "Next Level",
+  "model": "3601",
+  "pick": null,
+  "code": null,
+  "techniques": [
+   "DTG",
+   "EMBROIDERY"
+  ],
+  "pinks": []
+ },
+ {
+  "id": 610,
+  "title": "Unisex Long Sleeve T-Shirt | Printstar 00102-CVL",
+  "brand": "Printstar",
+  "model": "00102-CVL",
+  "pick": "Light Pink",
+  "code": "#ffe6e0",
+  "techniques": [
+   "DTG",
+   "EMBROIDERY"
+  ],
+  "pinks": [
+   "Light Pink"
+  ]
+ },
+ {
+  "id": 753,
+  "title": "Unisex Garment-Dyed Heavyweight Long Sleeve Shirt | Comfort Colors 6014",
+  "brand": "Comfort Colors",
+  "model": "6014",
+  "pick": null,
+  "code": null,
+  "techniques": [
+   "DTG",
+   "EMBROIDERY",
+   "DTFILM"
+  ],
+  "pinks": []
+ },
+ {
+  "id": 748,
+  "title": "Unisex Premium Heavyweight Long Sleeve Shirt | AS Colour 5081",
+  "brand": "AS Colour",
+  "model": "5081",
+  "pick": null,
+  "code": null,
+  "techniques": [
+   "DTG",
+   "EMBROIDERY",
+   "DTFILM"
+  ],
+  "pinks": []
+ }
+]
