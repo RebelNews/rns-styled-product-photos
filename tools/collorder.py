@@ -18,22 +18,35 @@ def design(title):
         n = re.sub(s, '', d, flags=re.I)
         if n != d and n.strip(): d = n; break
     return re.sub(r'[\s\-–:]+$', '', d).strip().lower()
-# Units sold: (last 90 days, last 365 days), Shopify analytics, Nov 23 2026. Refresh this table when re-running.
-SALES = {"I Identify as a Conspiracy Theorist Unisex T-Shirt": (26, 94), "This Is My Pride Flag Unisex T-Shirt": (10, 50), "REBEL Logo Unisex T-Shirt": (9, 39), "Rebel Box Logo Sticker": (16, 38),
- "Rebel News Typography Logo Unisex T-Shirt": (5, 35), "Rebel News Bullhorn Sticker": (12, 33), "I Identify as a Conspiracy Theorist Mug": (5, 32), "REBEL Logo Unisex Hoodie": (4, 29),
- "Get Up for Your PM Unisex T-Shirt": (1, 28), "UNGOVERNABLE Unisex T-Shirt": (6, 21), "John 8:32 Unisex Hoodie": (2, 21), "Freedom Isn't Free Canada Unisex T-Shirt": (9, 21),
- "Proud Aussie Unisex T-Shirt": (2, 20), "Ban Idiots Not Guns Unisex T-Shirt": (5, 18), "REBEL Trucker Cap": (2, 17), "REBEL Logo Cuffed Beanie": (2, 16),
- "Freedom Isn't Free Unisex T-Shirt (Australia)": (3, 15), "Ostrich Poster Unisex T-Shirt": (3, 15), "Proud Member of the Small Fringe Minority Unisex T-Shirt": (4, 15), "F*ck Hamas Sticker": (6, 15),
- "Rebel News Stacked Logo Baseball Cap": (3, 14), "F*ck Hamas II Unisex T-Shirt": (4, 14), "REBEL Logo Baseball Cap": (3, 13), "God Keep Our Land Unisex T-Shirt": (2, 13),
- "My Rights Don't End Where Your Feelings Begin Unisex T-Shirt": (3, 13), "UNGOVERNABLE Unisex Hoodie": (3, 12), "This Is My Pride Flag (Canada) Unisex T-Shirt": (1, 12), "Rebel Typography Logo Unisex Hoodie": (5, 12),
- "No Human Balls! Sticker": (5, 11), "All I Want for Christmas Is a New Prime Minister Mug": (0, 11), "Alberta First Unisex T-Shirt": (2, 11), "Keep Your Head Out of the Sand Ostrich Unisex T-Shirt": (0, 10),
- "Rebel News Logo Mug": (2, 10), "Freedom Never Dies Unisex T-Shirt": (0, 10), "Make Canada Great Again Baseball Cap": (1, 10), "Freedom Isn't Free Canada Unisex Hoodie": (2, 9),
- "F*ck Hamas Unisex T-Shirt": (1, 9), "Happy Australia Day Unisex T-Shirt": (2, 9), "Two Genders Unisex T-Shirt": (1, 8), "Make Canada Great Again Camo Trucker Cap": (0, 8),
- "REBEL Logo Unisex Crewneck Sweatshirt": (0, 8), "True Story Nativity Unisex Hoodie": (7, 8), "My Boycott Coffee Mug": (3, 8), "Rebel News Logo Horn Background Unisex T-Shirt": (1, 7),
- "UNGOVERNABLE Unisex Crewneck Sweatshirt": (0, 7), "Rebel Bullhorn Logo Unisex T-Shirt": (0, 7), "Stand Tall Unisex T-Shirt": (1, 7), "Ostrich Avengers Unisex T-Shirt": (0, 7),
- "Cluck the System Unisex T-Shirt": (2, 7), "Definition of a Woman Unisex T-Shirt": (4, 6), "F*ck Hamas Unisex Hoodie": (1, 6), "True Story Nativity Unisex Long Sleeve Shirt": (5, 6),
- "Make Canada Great Again Unisex T-Shirt": (0, 6), "Proud Member of the Small Fringe Minority Unisex Hoodie": (3, 6), "True Story Nativity Unisex T-Shirt": (1, 6), "True North Strong and Free Unisex T-Shirt": (1, 6),
- "No Balls in Women's Stalls Unisex T-Shirt": (4, 4), "Galatians 5:13 Unisex Hoodie": (4, 5), "UNGOVERNABLE Cuffed Beanie": (4, 5), "Rebel at Heart Unisex Crewneck Sweatshirt": (2, 5)}
+# Units sold: (last 90 days, last 365 days), Shopify analytics (net items sold by product title), Dec 1 2026. Every product with 4 or more sold in 365 days.
+# Refresh this table when re-running. Titles of draft or archived products are harmless: only products live on the storefront are ordered.
+SALES = {"I Identify as a Conspiracy Theorist Unisex T-Shirt": (28, 95), "Make Tim Hortons Canadian Again Unisex T-Shirt": (0, 64), "This Is My Pride Flag Unisex T-Shirt": (19, 58), "REBEL Logo Unisex T-Shirt": (13, 43),
+ "Rebel Box Logo Sticker": (13, 40), "I Identify as a Conspiracy Theorist Mug": (11, 38), "Rebel News Bullhorn Sticker": (8, 36), "Rebel News Typography Logo Unisex T-Shirt": (5, 36),
+ "Get Up for Your PM Unisex T-Shirt": (2, 29), "Ban Idiots Not Guns Unisex T-Shirt": (15, 29), "REBEL Logo Unisex Hoodie": (3, 28), "Built NOT Stolen Unisex T-Shirt": (8, 28),
+ "Freedom Isn't Free Canada Unisex T-Shirt": (17, 27), "UNGOVERNABLE Unisex T-Shirt": (9, 23), "Freedom Isn't Free Unisex T-Shirt (Australia)": (10, 23), "UNGOVERNABLE Unisex Hoodie": (11, 19),
+ "Proud Aussie Unisex T-Shirt": (0, 19), "F*ck Hamas Sticker": (5, 18), "REBEL Logo Cuffed Beanie": (4, 17), "John 8:32 Unisex Hoodie": (2, 17),
+ "REBEL Trucker Cap": (4, 17), "Proud Member of the Small Fringe Minority Unisex T-Shirt": (3, 16), "F*ck Hamas II Unisex T-Shirt": (4, 16), "My Rights Don't End Where Your Feelings Begin Unisex T-Shirt": (5, 15),
+ "No Human Balls! Sticker": (6, 14), "REBEL Logo Baseball Cap": (4, 14), "True Story Nativity Unisex Hoodie": (12, 13), "Ostrich Poster Unisex T-Shirt": (3, 13),
+ "God Keep Our Land Unisex T-Shirt": (2, 13), "True Story Nativity Unisex Long Sleeve Shirt": (12, 13), "Rebel Typography Logo Unisex Hoodie": (6, 13), "All I Want for Christmas Is a New Prime Minister Mug": (2, 13),
+ "Rebel News Stacked Logo Baseball Cap": (3, 12), "Still NO Proof Unisex T-Shirt": (2, 12), "Make Canada Great Again Baseball Cap": (2, 11), "This Is My Pride Flag (Canada) Unisex T-Shirt": (1, 11),
+ "Alberta First Unisex T-Shirt": (2, 11), "Keep Your Head Out of the Sand Ostrich Unisex T-Shirt": (1, 11), "Australian Pronouns Unisex T-Shirt": (7, 11), "Happy Australia Day Unisex T-Shirt": (3, 10),
+ "Freedom Isn't Free Canada Unisex Hoodie": (2, 10), "Rebel News Logo Mug": (3, 10), "F*ck Hamas Unisex T-Shirt": (1, 9), "Two Genders Unisex T-Shirt": (2, 9),
+ "My Boycott Coffee Mug": (2, 8), "Make Canada Great Again Camo Trucker Cap": (0, 8), "REBEL Logo Unisex Crewneck Sweatshirt": (0, 8), "Freedom Never Dies Unisex T-Shirt": (0, 8),
+ "Rebel News Logo Horn Background Unisex T-Shirt": (2, 8), "Rebel at Heart Unisex Crewneck Sweatshirt": (4, 7), "Stand Tall Unisex T-Shirt": (1, 7), "Dig Deeper Unisex T-Shirt": (4, 7),
+ "UNGOVERNABLE Unisex Crewneck Sweatshirt": (0, 7), "Proud Member of the Small Fringe Minority Unisex Hoodie": (3, 7), "Due to Inflation I Am Your Christmas Gift Mug": (4, 7), "Rebel Bullhorn Logo Unisex T-Shirt": (0, 7),
+ "Cluck the System Unisex T-Shirt": (2, 7), "Definition of a Woman Unisex T-Shirt": (1, 6), "Defund the Politicians Unisex T-Shirt": (1, 6), "You Can’t Handle The Truth Unisex T-Shirt": (2, 6),
+ "True North Strong and Free Unisex T-Shirt": (1, 6), "Carney Stole Christmas Unisex T-Shirt": (6, 6), "True Story Nativity Unisex T-Shirt": (1, 6), "Make Canada Great Again Unisex T-Shirt": (0, 6),
+ "This Land Is My Land Unisex T-Shirt": (3, 6), "Australia Stands With Israel Unisex T-Shirt": (1, 6), "Ostrich Avengers Unisex T-Shirt": (0, 6), "It's Merry Christmas Unisex T-Shirt": (5, 5),
+ "God, Guns & Freedom Canada Unisex T-Shirt": (0, 5), "True Story Nativity Mug": (1, 5), "I Stand With David Unisex T-Shirt": (1, 5), "F*ck Hamas Unisex Hoodie": (1, 5),
+ "Stop the Carbon Tax Sticker": (0, 5), "Freedom Isn't Free Flag Unisex T-Shirt (Australia)": (1, 5), "Cluck Carney Unisex T-Shirt": (0, 5), "Respect My Property Rights Unisex T-Shirt": (4, 5),
+ "I Stand With Trump Mug": (0, 5), "UNGOVERNABLE Cuffed Beanie": (4, 5), "All Lives Matter Unisex T-Shirt": (1, 5), "Tim Hortons Always Foreign Unisex T-Shirt": (0, 5),
+ "Dominion Day Unisex T-Shirt": (0, 5), "Galatians 5:13 Unisex Hoodie": (4, 5), "Rebel Bullhorn Logo Men's Tank Top": (0, 4), "Girls Just Wanna Have Guns Unisex Hoodie": (1, 4),
+ "MCGA Baseball Cap": (0, 4), "All I Want for Christmas Is a New Prime Minister Unisex T-Shirt": (1, 4), "My Rights Don't End Where Your Feelings Begin Unisex Hoodie": (2, 4), "Uncensorable Unisex T-Shirt": (2, 4),
+ "All I Want for Christmas Is a New Prime Minister Unisex Crewneck Sweatshirt": (3, 4), "UNGOVERNABLE Baseball Cap": (1, 4), "Alberta First Sticker": (4, 4), "Brilliant Cross Distressed Baseball Cap": (0, 4),
+ "I Love Meat Unisex T-Shirt": (4, 4), "UNGOVERNABLE Sticker": (4, 4), "UNGOVERNABLE Trucker Cap": (0, 4), "Proud Member of the Small Fringe Minority Vintage Baseball Cap": (2, 4),
+ "Canadian Jobs Are Worth More Than Cheap Coffee Unisex T-Shirt": (1, 4), "It's One Nation or No Nation Unisex T-Shirt": (4, 4), "Free Tommy Robinson Unisex T-Shirt": (2, 4), "Make Ireland Great Again Trucker Cap": (0, 4),
+ "UNGOVERNABLE Alberta Edition Cuffed Beanie": (0, 4), "This Land Is God's Land Unisex T-Shirt": (4, 4), "All I Want for Christmas Is (Still) a New Prime Minister Black Mug": (4, 4), "No Balls in Women's Stalls Unisex T-Shirt": (4, 4),
+ "Buried Truth Unisex T-Shirt": (1, 4), "Rebel News With Horn Mug": (0, 4)}
 def sold(p): return SALES.get(p['title'], (0, 0))
 def score(p):
     """Twelve-month units plus double weight on the last 90 days, so one recent bulk order does not outrank a steady seller."""
